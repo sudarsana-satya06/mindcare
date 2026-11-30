@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 440" role="img"><title>Ilustrasi seseorang yang tenang dan merefleksikan perasaannya</title>
+<circle cx="265" cy="225" r="190" fill="#EAF5FF"/>
+<path d="M95 300c-30-70 20-150 95-165s150 5 190 60 20 135-45 170-190 35-240-65z" fill="#FFF5D6"/>
+<circle cx="95" cy="110" r="14" fill="#FFBD27"/><circle cx="440" cy="90" r="9" fill="#249BFA" opacity=".5"/><circle cx="470" cy="330" r="16" fill="#FFBD27" opacity=".7"/><circle cx="60" cy="270" r="8" fill="#249BFA" opacity=".4"/>
+<!-- awan pikiran + hati -->
+<circle cx="345" cy="150" r="12" fill="#fff"/><circle cx="318" cy="182" r="8" fill="#fff"/>
+<rect x="340" y="40" width="150" height="92" rx="46" fill="#fff"/>
+<path d="M415 112c-26-17-38-30-38-44 0-12 9-20 19-20 8 0 15 4 19 11 4-7 11-11 19-11 10 0 19 8 19 20 0 14-12 27-38 44z" fill="#FFBD27"/>
+<!-- sofa/bantal -->
+<rect x="110" y="320" width="300" height="60" rx="30" fill="#249BFA"/><rect x="130" y="290" width="260" height="52" rx="26" fill="#1768AC"/>
+<!-- tubuh -->
+<path d="M205 330c-5-70 15-120 55-120s60 50 55 120z" fill="#249BFA"/>
+<path d="M235 230c10 14 40 14 50 0l8 26c-18 16-48 16-66 0z" fill="#EAF5FF"/>
+<!-- kepala -->
+<circle cx="260" cy="170" r="38" fill="#FFD9B5"/>
+<path d="M222 165c0-30 20-48 42-46 22 2 36 18 34 44-12-14-28-22-48-20-12 1-20 8-28 22z" fill="#253247"/>
+<path d="M243 180q7 6 14 0M268 180q7 6 14 0" stroke="#253247" stroke-width="3" fill="none" stroke-linecap="round"/>
+<path d="M250 196q10 8 20 0" stroke="#C2693F" stroke-width="3" fill="none" stroke-linecap="round"/>
+<!-- tangan di dada -->
+<ellipse cx="262" cy="255" rx="22" ry="12" fill="#FFD9B5"/>
+<!-- tanaman -->
+<rect x="400" y="330" width="44" height="52" rx="10" fill="#FFBD27"/>
+<path d="M422 330c-30-10-40-50-28-80 24 10 36 40 28 80zM422 330c10-40 40-60 62-56-4 34-30 56-62 56z" fill="#2dc58a"/>
+<path d="M30 395h460" stroke="#EAF5FF" stroke-width="6" stroke-linecap="round"/>
+</svg>

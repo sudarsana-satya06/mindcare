@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 400" role="img"><title>Ilustrasi konselor yang membalas pesan dengan hangat</title>
+<style>
+*{transform-box:view-box}
+.blob{transform-origin:240px 220px;animation:blob 9s ease-in-out infinite}
+.sun{transform-origin:420px 80px;animation:drift 5s ease-in-out infinite}
+.gold{transform-origin:60px 330px;animation:drift 6s ease-in-out -2s infinite}
+.heart{transform-origin:240px 250px;animation:beat 2.4s ease-in-out infinite}
+.bub1{animation:float 4.2s ease-in-out infinite}
+.bub2{animation:float 5s ease-in-out -2.2s infinite}
+.dot{animation:hop 1.5s ease-in-out infinite}
+.dot.d2{animation-delay:.18s}.dot.d3{animation-delay:.36s}
+.ln{stroke-dasharray:1;stroke-dashoffset:1;animation:type 4.5s ease-in-out infinite}
+.ln.l2{animation-delay:.5s}
+.mini{opacity:0;animation:rise 4.5s ease-in infinite}
+.mini.m2{animation-delay:1.5s}.mini.m3{animation-delay:3s}
+.tick{transform-origin:384px 176px;animation:pop 3.6s ease-in-out infinite}
+.spark{opacity:0;animation:twinkle 3s ease-in-out infinite;transform-box:fill-box;transform-origin:center}
+.spark.s2{animation-delay:1s}.spark.s3{animation-delay:2s}.spark.s4{animation-delay:1.5s}
+@keyframes blob{0%,100%{transform:rotate(0) scale(1)}50%{transform:rotate(7deg) scale(1.05)}}
+@keyframes drift{0%,100%{transform:translate(0,0) scale(1)}50%{transform:translate(8px,-12px) scale(1.12)}}
+@keyframes beat{0%,100%{transform:scale(1)}14%{transform:scale(1.1)}28%{transform:scale(1)}42%{transform:scale(1.07)}56%{transform:scale(1)}}
+@keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-12px)}}
+@keyframes hop{0%,60%,100%{transform:translateY(0)}30%{transform:translateY(-7px)}}
+@keyframes type{0%{stroke-dashoffset:1}35%,75%{stroke-dashoffset:0}100%{stroke-dashoffset:1}}
+@keyframes rise{0%{opacity:0;transform:translate(0,0) scale(.6)}15%{opacity:.95}100%{opacity:0;transform:translate(var(--dx),-120px) scale(1.15)}}
+@keyframes pop{0%,55%,100%{transform:scale(0);opacity:0}65%{transform:scale(1.25);opacity:1}75%,92%{transform:scale(1);opacity:1}}
+@keyframes twinkle{0%,100%{opacity:0;transform:scale(.3) rotate(0)}50%{opacity:1;transform:scale(1) rotate(45deg)}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}.ln{stroke-dashoffset:0}}
+</style>
+<defs><path id="h" d="M0 7C-11 -1 -11 -10 -5.5 -10C-2.5 -10 0 -8 0 -5.5C0 -8 2.5 -10 5.5 -10C11 -10 11 -1 0 7Z"/>
+<path id="st" d="M0-9L2.4-2.4L9 0L2.4 2.4L0 9L-2.4 2.4L-9 0L-2.4-2.4Z"/></defs>
+<path class="blob" d="M70 210c-20-80 50-160 140-160s170 50 190 130-30 160-130 180S95 290 70 210z" fill="#EAF5FF"/>
+<circle class="sun" cx="420" cy="80" r="26" fill="#FFF5D6"/><circle class="gold" cx="60" cy="330" r="18" fill="#FFBD27" opacity=".7"/>
+<g class="heart"><path d="M240 142l92 34v76c0 54-42 88-92 108-50-20-92-54-92-108v-76z" fill="#249BFA"/>
+<path d="M240 142l92 34v76c0 54-42 88-92 108z" fill="#1672C4" opacity=".28"/>
+<path d="M240 292c-44-30-62-52-62-76 0-20 15-33 32-33 14 0 25 6 30 17 5-11 16-17 30-17 17 0 32 13 32 33 0 24-18 46-62 76z" fill="#fff"/>
+<path d="M190 214c0-9 5-16 14-18" stroke="#FFBD27" stroke-opacity=".9" stroke-width="6" stroke-linecap="round" fill="none"/></g>
+<g transform="translate(215 160)"><use class="mini" href="#h" fill="#FF8FA3" style="--dx:-18px"/></g>
+<g transform="translate(245 150)"><use class="mini m2" href="#h" fill="#249BFA" style="--dx:6px"/></g>
+<g transform="translate(272 162)"><use class="mini m3" href="#h" fill="#FFBD27" style="--dx:22px"/></g>
+<g class="bub1"><rect x="70" y="90" width="130" height="64" rx="32" fill="#249BFA"/><path d="M110 152l-6 28 30-24z" fill="#249BFA"/>
+<circle class="dot d1" cx="110" cy="122" r="6" fill="#fff"/><circle class="dot d2" cx="135" cy="122" r="6" fill="#fff"/><circle class="dot d3" cx="160" cy="122" r="6" fill="#fff"/></g>
+<g class="bub2"><rect x="290" y="60" width="130" height="64" rx="32" fill="#fff" stroke="#249BFA" stroke-width="4"/><path d="M380 122l8 26-28-20z" fill="#fff" stroke="#249BFA" stroke-width="4" stroke-linejoin="round"/>
+<path class="ln" pathLength="1" d="M320 92h70" stroke="#249BFA" stroke-width="5" stroke-linecap="round"/><path class="ln l2" pathLength="1" d="M320 108h44" stroke="#249BFA" stroke-width="5" stroke-linecap="round"/></g>
+<use class="spark" href="#st" x="48" y="140" fill="#FFBD27"/><use class="spark s2" href="#st" x="440" y="230" fill="#249BFA"/><use class="spark s3" href="#st" x="400" y="340" fill="#FFBD27"/><use class="spark s4" href="#st" x="225" y="38" fill="#249BFA"/>
+<g class="tick"><circle cx="384" cy="176" r="15" fill="#3DBE84"/><path d="M376 176l6 6 11-12" stroke="#fff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" fill="none"/></g></svg>

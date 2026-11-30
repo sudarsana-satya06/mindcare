@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 400" role="img"><title>Ilustrasi hati dan percakapan yang menenangkan</title>
+<path d="M70 210c-20-80 50-160 140-160s170 50 190 130-30 160-130 180S95 290 70 210z" fill="#EAF5FF"/>
+<circle cx="420" cy="80" r="26" fill="#FFF5D6"/><circle cx="60" cy="330" r="18" fill="#FFBD27" opacity=".7"/>
+<path d="M240 330c-70-48-100-84-100-122 0-32 24-54 52-54 22 0 40 10 48 28 8-18 26-28 48-28 28 0 52 22 52 54 0 38-30 74-100 122z" fill="#FFBD27"/>
+<rect x="70" y="90" width="130" height="64" rx="32" fill="#249BFA"/><path d="M110 152l-6 28 30-24z" fill="#249BFA"/>
+<circle cx="110" cy="122" r="6" fill="#fff"/><circle cx="135" cy="122" r="6" fill="#fff"/><circle cx="160" cy="122" r="6" fill="#fff"/>
+<rect x="290" y="60" width="130" height="64" rx="32" fill="#fff" stroke="#249BFA" stroke-width="4"/><path d="M380 122l8 26-28-20z" fill="#fff" stroke="#249BFA" stroke-width="4" stroke-linejoin="round"/>
+<path d="M320 92h70M320 108h44" stroke="#249BFA" stroke-width="5" stroke-linecap="round"/>
+</svg>

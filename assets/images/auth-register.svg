@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 440" role="img"><title>Ilustrasi seseorang yang tenang dan merefleksikan perasaannya</title>
+<style>
+*{transform-box:view-box}
+.bg1{transform-origin:265px 225px;animation:pulse 7s ease-in-out infinite}
+.bg2{transform-origin:230px 300px;animation:sway 10s ease-in-out infinite}
+.o1{transform-origin:95px 110px;animation:drift 5s ease-in-out infinite}
+.o2{transform-origin:440px 90px;animation:drift 6s ease-in-out -1.5s infinite}
+.o3{transform-origin:470px 330px;animation:drift 7s ease-in-out -3s infinite}
+.o4{transform-origin:60px 270px;animation:drift 5.5s ease-in-out -2s infinite}
+.cloud{animation:float 5s ease-in-out infinite}
+.pop{animation:pop 3.2s ease-in-out infinite}
+.pop.p2{animation-delay:.35s}
+.heart{transform-origin:415px 80px;animation:beat 2.4s ease-in-out infinite}
+.person{transform-origin:260px 335px;animation:breathe 4.6s ease-in-out infinite}
+.head{transform-origin:260px 205px;animation:tilt 6s ease-in-out infinite}
+.hand{transform-origin:262px 255px;animation:handm 4.6s ease-in-out infinite}
+.leafA,.leafB{transform-origin:422px 332px}
+.leafA{animation:leaf 4s ease-in-out infinite}
+.leafB{animation:leaf 4s ease-in-out -1.3s infinite}
+.spark{opacity:0;animation:twinkle 3s ease-in-out infinite;transform-box:fill-box;transform-origin:center}
+.spark.s2{animation-delay:1s}.spark.s3{animation-delay:2s}.spark.s4{animation-delay:1.5s}
+@keyframes pulse{0%,100%{transform:scale(1)}50%{transform:scale(1.035)}}
+@keyframes sway{0%,100%{transform:rotate(0)}50%{transform:rotate(6deg) scale(1.04)}}
+@keyframes drift{0%,100%{transform:translate(0,0) scale(1)}50%{transform:translate(7px,-12px) scale(1.15)}}
+@keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-10px)}}
+@keyframes pop{0%,100%{transform:scale(1);opacity:1}50%{transform:scale(1.35);opacity:.85}}
+@keyframes beat{0%,100%{transform:scale(1)}14%{transform:scale(1.14)}28%{transform:scale(1)}42%{transform:scale(1.09)}56%{transform:scale(1)}}
+@keyframes breathe{0%,100%{transform:scale(1,1)}50%{transform:scale(1.015,1.03)}}
+@keyframes tilt{0%,100%{transform:rotate(-2deg)}50%{transform:rotate(2.5deg)}}
+@keyframes handm{0%,100%{transform:translateY(0)}50%{transform:translateY(-2px)}}
+@keyframes leaf{0%,100%{transform:rotate(-3deg)}50%{transform:rotate(4deg)}}
+@keyframes twinkle{0%,100%{opacity:0;transform:scale(.3) rotate(0)}50%{opacity:1;transform:scale(1) rotate(45deg)}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<defs><path id="st" d="M0-9L2.4-2.4L9 0L2.4 2.4L0 9L-2.4 2.4L-9 0L-2.4-2.4Z"/></defs>
+<circle class="bg1" cx="265" cy="225" r="190" fill="#EAF5FF"/>
+<path class="bg2" d="M95 300c-30-70 20-150 95-165s150 5 190 60 20 135-45 170-190 35-240-65z" fill="#FFF5D6"/>
+<circle class="o1" cx="95" cy="110" r="14" fill="#FFBD27"/><circle class="o2" cx="440" cy="90" r="9" fill="#249BFA" opacity=".5"/><circle class="o3" cx="470" cy="330" r="16" fill="#FFBD27" opacity=".7"/><circle class="o4" cx="60" cy="270" r="8" fill="#249BFA" opacity=".4"/>
+<g class="cloud">
+<circle class="pop" style="transform-origin:345px 150px" cx="345" cy="150" r="12" fill="#fff"/><circle class="pop p2" style="transform-origin:318px 182px" cx="318" cy="182" r="8" fill="#fff"/>
+<rect x="340" y="40" width="150" height="92" rx="46" fill="#fff"/>
+<path class="heart" d="M415 112c-26-17-38-30-38-44 0-12 9-20 19-20 8 0 15 4 19 11 4-7 11-11 19-11 10 0 19 8 19 20 0 14-12 27-38 44z" fill="#FFBD27"/></g>
+<rect x="110" y="320" width="300" height="60" rx="30" fill="#249BFA"/><rect x="130" y="290" width="260" height="52" rx="26" fill="#1768AC"/>
+<g class="person">
+<path d="M205 330c-5-70 15-120 55-120s60 50 55 120z" fill="#249BFA"/>
+<path d="M235 230c10 14 40 14 50 0l8 26c-18 16-48 16-66 0z" fill="#EAF5FF"/>
+<g class="head"><circle cx="260" cy="170" r="38" fill="#FFD9B5"/>
+<path d="M222 165c0-30 20-48 42-46 22 2 36 18 34 44-12-14-28-22-48-20-12 1-20 8-28 22z" fill="#253247"/>
+<path d="M243 180q7 6 14 0M268 180q7 6 14 0" stroke="#253247" stroke-width="3" fill="none" stroke-linecap="round"/>
+<path d="M250 196q10 8 20 0" stroke="#C2693F" stroke-width="3" fill="none" stroke-linecap="round"/></g>
+<ellipse class="hand" cx="262" cy="255" rx="22" ry="12" fill="#FFD9B5"/></g>
+<rect x="400" y="330" width="44" height="52" rx="10" fill="#FFBD27"/>
+<path class="leafA" d="M422 330c-30-10-40-50-28-80 24 10 36 40 28 80z" fill="#2dc58a"/>
+<path class="leafB" d="M422 330c10-40 40-60 62-56-4 34-30 56-62 56z" fill="#2dc58a"/>
+<path d="M30 395h460" stroke="#EAF5FF" stroke-width="6" stroke-linecap="round"/>
+<use class="spark" href="#st" x="130" y="60" fill="#FFBD27"/><use class="spark s2" href="#st" x="40" y="190" fill="#249BFA"/><use class="spark s3" href="#st" x="470" y="200" fill="#FFBD27"/><use class="spark s4" href="#st" x="330" y="250" fill="#249BFA"/>
+</svg>

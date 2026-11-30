@@ -1,0 +1,8 @@
+.env
+uploads/*
+!uploads/.gitkeep
+storage/*
+!storage/.htaccess
+!storage/backups/
+storage/backups/*
+!storage/backups/.gitkeep
